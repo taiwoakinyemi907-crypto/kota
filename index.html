@@ -1,338 +1,384 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <style>
-       *{
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-        }
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Kota Blog Clone</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+    <!-- Announcement -->
+    <div class="announcement">
+        Employee benefit renewal coming up? <a href="#">Get a free benefits review →</a>
+    </div>
 
-    body{
-        background: #f8f8f8;
-    }
+    <!-- Navbar -->
 
-    /* Banner */
-    .Banner{
-        background: #7445e5;
-        color: white;
-        text-align: center;
-        padding: 20px;
-        font-size: 18px;
-    }
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="images/kota head.png" alt="logo">
+            </div>
 
-    /* navbar */
-    .navbar{
-        width: 90px;
-        max-width: 1000px;
-        margin: 40px auto 20px;
-        background: #f2efeb;
-        border-radius: 25pzx;
-        padding: 30px;
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-    }
-
-    .logo{
-        font-size: 50px;
-        font-weight: bold;
-    }
-
-    .nav-buttons{
-        display: flex;
-        gap: 20px;
-    }
-
-    .demo-btn, .menu-btn{
-        background: white;
-        border: 2px solid #ddd;
-        border-radius: 118px;
-        padding: 18px 25px;
-        font-size: 20px;
-        cursor: pointer;
-    }
-
-    .menu-btn{
-        width: 80px;
-        height: 80px;
-        font-size:30px;
-    }
-
-    /* Topic */
-    .topics{
-        text-align: center;
-        margin-top: 20px;
-    }
-
-    .topics-link{
-        text-decoration: none;
-        color: #888;
-        font-size: 20px;
-        letter-spacing: 2px;
-    }
-
-    .topics a{
-        text-align: center;
-        margin-top: 20px;
-    }
-
-   
-    .topics div{
-        text-decoration: none;
-        color:  #111;
-        font-size: 42px;
-        font-weight: 500px;
-        transition: 0.3s;
-        text-align: center;
-    }
-
-    .topics li a:hover{
-        color: #7445e5;
-    }
-
-    .hero button{
-        font-size: 20px;
-        color: #111;
-        text-align: rightx;
-    }
-
-    /* Hero section */
-    .hero{
-        padding: 40px;
-    }
-
-    .tag{
-        display: inline-block;
-        background: #ecebe7;
-        padding: 15px 28px;
-        border-radius: 40px;
-        font-size: 18px;
-        margin-bottom: 50px
-    }
-
-    .hero h1{
-        font-size: 72px;
-        line-height: 1.0;
-        font-weight: 200px;
-        max-width: 1000px;
-    }
-
-    .date{
-        margin-top: 120px;
-        font-size: 28px;
-        color: #444;
-    }
-
-    .btn{
-        margin-top: 40px;
-        padding: 24px 40px;
-        background: white;
-        border: 2px solid #d4d4d4;
-        border-radius: 20px;
-        font-size: 24px;
-        cursor: pointer;
-    }
-
-    .btn span{
-        margin-left: 10px;
-    }
-
-    /* Latest stories */
-    .stories{
-        padding: 180px 40px 50px;
-    }
-
-    .stories h2{
-        font-size: 72px;
-        font-weight: 700px;
-        margin-bottom: 50px;
-    }
-
-    .search-box{
-        display: flex;
-        align-items: center;
-        background: white;
-        border: 2px solid #bfbfbf;
-        border-radius: 25px;
-        padding: 22px 25px;
-        max-width: 850px;
-    }
-
-    .search-box i{
-        font-size: 32px;
-        color: #777;
-    }
-
-    .search-box input{
-        width: 100%;
-        border: none;
-        outline: none;
-        font-size: 32px;
-        margin-left: 15px;
-        background: transparent;
-        color: #666;
-    }
-    
-    .blog-card{
-        max-width: 420px;
-    }
-
-    .card img{
-        width: 100px;
-        height: auto;
-        border-radius: 20px;
-        display: block;
-    }
-
-    .blog-card{
-        width: 700px;
-        background: #f3f3f3;
-        padding: 40px;
-    }
-
-    .blog-card h2{
-        font-size: 64px;
-        font-weight: 400px;
-        line-height: 1.2;
-        color: #111;
-        margin-bottom: 60px;
-    }
-
-    .blog-card p{
-        font-size: 52px;
-        color: #000;
-        font-weight: 400px;
-    }
-
-    .card{
-        margin-bottom: 40px;
-    }
-
-    .card-image{
-        width: 100%;
-        border-radius: 20px;
-        overflow: hidden;
-        margin-bottom: 16px;
-    }
-
-    .card-image img {
-        width: 100%;
-        height: auto;
-        display: block;
-    }
-
-    .card h2{
-        font-size: 20px;
-        font-weight: 600px;
-        margin-bottom: 8px;
-        color: #0a0a0a;
-    }
-
-    .card .date{
-        font-size: 15px;
-        color: #6b7280;
+            <ul class="nav-links">
+                <li class="dropdown">
+                    <a href="#">Products</a>
+                    <div class="products-btn">
+                            <span class="arrow">^</span>
+                    </div>
+                    <div class="dropdown-menu products">
+                        <div class="products-grid">
+                            <div class="card">
+                                <h3>Health Insurance</h3>
+                                <img src="images/dropdown 1.htm" alt="Health Insurance" class="card-img">
+                            </div>
+                            <div class="card">
+                                <h3>Pension Contribution</h3>
+                                <img src="images/dropdown 2.htm" alt="Pension Contribution" class="card-img">
+                            </div>
+                            <div class="card">
+                                <h3>Life Insurance</h3>
+                                <img src="images/dropdown3.webp" alt="Life Insurance" class="card-img">
+                            </div>
+                            <div class="card">
+                                <h3>Flexible Benefits</h3>
+                                <img src="images/dropdown4.webp" alt="Flexible Benefits" class="card-img">
+                            </div>
+                            
+                            <div class="card span1">
+                                <img src="images/flex spend.png" alt="Flex spend  " class="card-img">
+                                <h2>Flex Spend Card</h2>
+                                <h5>effortlessly issue and manage employee benefit allowances and on debt card with authomated controls and payroll reporting.</h5>
+                            </div>
+                            <div class="card span2">
+                                <img src="images/Auto-enrolment.png" alt="Auto Enrolment" class="card img">
+                                <h2>Auto-Enrolment</h2>
+                                <h5>Sidestep the complexity and setup an Auto Enrolment excempt pension scheme in minutes with Kota</h5>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li><a href="#">Coverage</a></li>
+                <li><a href="#">Pricing</a></li>
+                <li><a href="#">Embedded</a></li>
+                <li class="dropdown">
+                    <a href="#">Resourse</a>
+                    <div class="products-btn">
+                            <span class="arrow">^</span>
+                    </div>
+                    <div class="dropdown-menu resources">
+                        <div class="resources-cards">
+                            <div class="card card1">
+                                <div>
+                                    <img src="images/blog resources.png" alt="">
+                                    <p>Blog</p>
+                                </div>
+                                <h6>Dive into the world of benefits with news, anouncement and in-dept blogs</h6>                                
+                            </div>
+                            <div class="card card2">
+                                <div>
+                                    <img src="images/case study.png" alt="">
+                                    <p>Case study</p>
+                                </div>
+                                <h6>See why people and finance teem are loving kota</h6>
+                            </div>
+                            <div class="card card3">
+                                <div>
+                                    <img src="images/help.png" alt="">
+                                    <p>Help</p>
+                                </div>
+                                <h6>Already a customer?Get the answers you need here.</h6>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+            <div class="buttons">
+                <a href="#" class="login">Log in</a>
+                <a href="#" class="demo">Book a demo</a>
+                <button class="hamburger">=</button>
+            </div>
+        </nav>
+    </header>
         
-    }
+<!-- ===========================
+     BLOG CATEGORIES
+=========================== -->
 
-    
-    @media (max-width:768px){
-        .blog-card h2{
-            font-size: 42px;
-        }
-        .blog-card p{
-            font-size: 28px;
-        }
-    }
-    </style>
-</head>
-<body>
-  <!-- Top Banner -->
-   <div class="Banner">
-    Employee benefit renewal coming up? Get free benefit review
-   </div>
+<section class="categories">
+    <a href="#">Learn</a>
+    <a href="#">Company News</a>
+    <a href="#">Meet the Team</a>
+    <a href="#">Product</a>
+    <a href="#">Partnerships</a>
+</section>
 
-   <!-- Navbar -->
-    <div class="Navbar">
-        <div class="logo">
-            <img src="kota" alt="KOTA">
+<section>
+    <div class="hero-topic">
+        <a href="#">EXPLORE TOPIC</a>
+    </div>
+</section>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-left">
+        <p class="small-title">
+        THE BLOG 
+        </p>
+
+        <h1>Kota Spend closes the loop:  one place for every employee benefit.</h1>
+
+        <p>
+            Create, manage and scale employee benefitswith one beautiful platform.
+        </p>
+        </div>
+        <div class="hero-right">
+            <img src="images/blog 1.png" alt="hero">
         </div>
 
-        <div class="nav-buttond">
-            <button class="demo-bntn">Book a demo</button>
-            <!-- <button class="menu-btn">=</button> -->
+</section>
+<section>
+    <div class=""latest>
+        <h2>LATEST STORY</h2>
+    </div>
+    <div class="looking">
+        <input type="search" placeholder="What are you looking for?">
+    </div>
+</section>
+
+
+<!-- featured blog -->
+<section class="featured">
+    <div class="blog-card large">
+        <img src="images/blog 2.jpg" alt="">
+        <div class="blog-content">
+            <h2>
+                Flexible allowance made simple.
+            </h2>
+            <p>
+                Discover how flexible employee benefits help featured
+                build happier and more productive teams.
+            </p>
         </div>
     </div>
-
-    <!-- Topics -->
-    <div class="Topics">
-        <p class="Heading">Explore Topics</p>
-
-        <a href="#">Learn</a>
-        <a href="#">Company News</a>
-        <a href="#">Meet the Team</a>
-        <a href="#">Product</a>
-        <a href="#">Partnerships</a>
-    </div>
-
-    <section class="hero"> 
-        <div class="tag">THE BLOG</div>
-        <h1>
-            Kota spend closes <br>
-            the loop: one place <br>
-            for every employee <br>
-            benefit
-        </h1>
-
-        <p class="date">june 3,2026</p>
-        <button class="btn">
-            Read article
-              <span>-</span>
-        </button>
-    </section>
-    <section class="Stories">
-        <h2>Latest Stories</h2>
-        <div class="Search Box">
-            <I class="fa-solid fa-magnifying-glass"></I>
-            <input type="text"Placeholder="What are you looking for?">
+    <div class="small-column">
+        <div class="blog-card">
+            <img src="images/blog 3.png" alt="">
+            <div class="blog-content">
+                <h3>
+                    Why modern companies are switching to flexible benefits.
+                </h3>
+                <p>june 12, 2026</p>
+            </div>
         </div>
-    </section>
-
-    <div class="blog card">
-        <img src="photo.jpg" alt="Two professional discussing at a table">
-        <h2>12  Best PMI Brokers for UK Employers in 2026</h2>
-        <p>june 12</p>
-    </div>
-
-    <div class="card">
-        <div card-image>
-            <img src="image 1" alt="May 20263platform changelog">
+        <div class="blog-card">
+            <img src="images/blog 4.png" alt="">
+            <div class="blog-content">
+                <h3>
+                    Opinion: Employee benefits are the last offer to be integrated into HR platforms.
+                </h3>
+                <p>may 29,2026</p>
+            </div>
         </div>
-         <h2>Kota may update 2026: Spend card Expanded Coverage, Auto-Enrolment  Authomation</h2>
-    <p class="date">May 29, 2026</p>
     </div>
-   
+</section>
 
-    <div class="card">
-        <div card-image>
-            <img src="image 2" alt="Employee benefit opinion">
+     <!-- BLOG SECTION -->
+<section class="LATEST">
+    <div class="blog-grid">
+        <article class="post">
+
+            <img src="images/blog 5.png" alt="">
+
+            <div class="post-content">
+
+                <h3>What employees really want from their workplace benefits.</h3>
+
+                <p>Discover the latest trends shaping employee expectations.</p>
+
+            </div>
+
+        </article>
+
+        <article class="post">
+
+            <img src="images/blog 6.png" alt="">
+
+            <div class="post-content">
+
+                <h3>Managing allowances has never been easier.</h3>
+
+                <p>Everything in one dashboard for employers and employees.</p>
+            </div>
+
+        </article>
+
+        <article class="post">
+
+            <img src="images/blog 7.jpg" alt="">
+
+            <div class="post-content">
+                <h3>Kota expands across Europe.</h3>
+
+                <p>More businesses can now offer flexible employee benefits.</p>
+
+
+            </div>
+
+        </article>
+
+        <article class="post">
+
+            <img src="images/blog 8.webp" alt="">
+
+            <div class="post-content">
+                <h3>How to build a better benefits package.</h3>
+
+                <p>Simple ways to improve employee satisfaction.</p>
+
+
+            </div>
+
+        </article>
+
+        <article class="post">
+
+            <img src="images/blog 9.webp" alt="">
+
+            <div class="post-content">
+                <h3>Inside the Kota engineering team.</h3>
+
+                <p>Meet the people building the future of employee benefits.</p>
+
+
+            </div>
+
+        </article>
+
+        <article class="post">
+
+            <img src="images/blog 10.webp" alt="">
+
+            <div class="post-content">
+
+                <h3>Working together with leading insurance providers.</h3>
+
+                <p>Helping companies simplify benefit administration.</p>
+
+
+            </div>
+
+        </article>
+    </div>
+    <div class="blog-section">
+        <div class="card">
+            <img src="images/blog 11.webp" alt="">
+            <div class="content">
+                <h2>Here Are the 7 Best Employee Benefits Platforms in 2026</h2>
+                <p>January 15,2026</p>
+            </div>
         </div>
-        <h2>Opinion: Employee benefit are the last offer to be integrated into HR platform</h2>
-        <p class="date">April 27, 2026</p>
+        <div class="card">
+            <img src="images/blog 12.webp" alt="">
+            <div class="content">
+                <h2>Introducing Kota Spend: Flexible Allowances, Made Simple.</h2>
+                <p>december 2,2025</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="images/blog 13.webp" alt="">
+                <div class="content">
+                    <h2>Introducing Kota Spend: Flexible Allowances, Made Simple.</h2>
+                    <p>November 18,2025</p>
+                </div>
+        </div>
     </div>
-    <div class="card card-hero">
-        <div class="logo">Kota</div>
-        <h1>The Group Health <br>Insurance Renewal <br>playbook</h1>
+    <div class="load-more">
+        <a href="#">Load More </a>
     </div>
-    <h2 class="subheading">The Employer's complete playbook for Group Health Insurance Renewal(2026)</h2>
-    <p class="date">April 9, 2026</p>
-    <div class="card card-ui">
-        <img src="ui.png" alt="Benefits benchmarking tool UI">
-        <h2>Employee benefits benchmarking & Ireland: See how your package compares (Free Tools)</h2>
-        <div class="chat bubble"></div>
-    </div>
+</section>
+    <!-- Footer -->
+            <footer class="footer">
+                    <div class="footer-columns">
+                        <div class="footer-col">
+                            <h4>Benefits</h4>
+                            <a href="#">Critical illness cover</a>
+                            <a href="#">Death in service cover</a>
+                            <a href="#">Dental insurance</a>
+                            <a href="#">Employee pension</a>
+                            <a href="#">Employee spend card</a>
+                            <a href="#">Flexible benefits</a>
+                            <a href="#">Health cash plans</a>
+                            <a href="#">Health insurance</a>
+                            <a href="#">Income protection</a>
+                            <a href="#">Life insurance</a>
+                        </div>
+                            <div class="footer-col">
+                            <h4>Platform</h4>
+                            <a href="#">Benefits administration</a>
+                            <a href="#">Benefits management</a>
+                            <a href="#">Benefits tracking</a>
+                        </div>
+                        <div class="footer-col">
+                            <h4>Company</h4>
+                            <a href="#">Careers</a>
+                            <a href="#">Changelog</a>
+                            <a href="#">Help centre</a>
+                            <a href="#">Security</a>
+                            <a href="#">Trust centre</a>
+                        </div>
+                        <div class="footer-col">
+                            <h4>Resources</h4>
+                            <a href="#">Benchmark</a>
+                            <a href="#">Blog</a>
+                            <a href="#">Customers</a>
+                            <a href="#">Events</a>
+                        </div>
+                        </div>
+                    </div>
+                <div class="container">
+                <div class="footer-top">
+                    <div class="store-badges">
+                        <a href="#" class="store-badge">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+                        App Store
+                        </a>
+                        <a href="#" class="store-badge">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76c.3.17.64.22.99.13l12.12-6.99-2.56-2.56L3.18 23.76zM20.93 10.61L18.1 9l-2.95 2.95 2.95 2.95 2.86-1.65c.82-.47.82-1.65-.03-2.64zM2.01 1.05C1.7 1.37 1.5 1.85 1.5 2.49v19.02c0 .64.2 1.12.52 1.43l.08.07 10.65-10.65v-.25L2.09.98l-.08.07zm5.15 12.29l2.78-2.78 2.78 2.78-2.78 2.78-2.78-2.78z"/></svg>
+                        Google Play
+                        </a>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+                        </a>
+                        <a href="#" aria-label="LinkedIn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                        </a>
+                    </div>
+            
+            
+                    <div class="footer-bottom">
+                        <p class="footer-copy">© Copyright 2026 · Built with love from Europe 🖤</p>
+                        <p class="footer-legal">Yonder Technology Limited, trading as Kota, is regulated by the Central Bank of Ireland. Registered in Ireland (Company No. 711366) with registered office at 21 Holles Street, Dublin 2, D02 HR94. Yonder Financial Technology Ltd, trading as Kota, is an appointed representative of Innovative Risk Labs Ltd, under Firm Reference Number 1006553.</p>
+                    </div>
+                    <div class="footer-links">
+                        <a href="#">Terms of service</a>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of business</a>
+                        <a href="#">Schedule of fees and charges</a>
+                        <a href="#">Remuneration</a>
+                        <a href="#">Regulatory information</a>
+                    </div>
+                </div>
+                </footer>
+            </footer>
 </body>
+<script>
+    
+</script>
 </html>
